@@ -1,0 +1,78 @@
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;  /* top se start karwaye */
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 10px; /* upar space aur chaaro taraf gap */
+    overflow-y: auto; /* allow vertical scrolling if needed */
+}
+
+form {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 14px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 4px rgba(108, 99, 255, 0.4);
+    outline: none;
+}
+
+form input:hover,
+form textarea:hover,
+form select:hover {
+    border-color: #6c63ff;
+}
+
+form button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right, #6c63ff, #5848e5);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+    background: linear-gradient(to right, #5848e5, #6c63ff);
+    transform: scale(1.02);
+}
